@@ -1,0 +1,50 @@
+{
+  "accuracy_pct_by_trajectory_then_final_grid": {
+    "dense": {
+      "none": 80.8,
+      "per_channel": 32.44,
+      "per_tensor": 2.4
+    },
+    "fp32": {
+      "none": 79.52,
+      "per_channel": 36.04,
+      "per_tensor": 1.52
+    },
+    "per_channel": {
+      "none": 78.9,
+      "per_channel": 38.56,
+      "per_tensor": 2.14
+    },
+    "per_tensor": {
+      "none": 78.76,
+      "per_channel": 42.0,
+      "per_tensor": 5.7
+    }
+  },
+  "completed_fits": 4,
+  "delta_vs_fp32_trajectory_pp": {
+    "per_channel": {
+      "none": -0.62,
+      "per_channel": 2.52,
+      "per_tensor": 0.62
+    },
+    "per_tensor": {
+      "none": -0.76,
+      "per_channel": 5.96,
+      "per_tensor": 4.18
+    }
+  },
+  "id": "451c238fed3b53a0",
+  "interaction_channel_minus_tensor_pp": -1.66,
+  "same_grid_channel_minus_tensor_trajectory_pp": {
+    "none": 0.14,
+    "per_channel": -3.44,
+    "per_tensor": -3.56
+  },
+  "same_trajectory_channel_minus_tensor_delta_pp": {
+    "per_channel": 1.9,
+    "per_tensor": 1.78
+  },
+  "scope": "Exploratory. One baseline, one fine-tuning seed. CIFAR-100 train split only.",
+  "validation_evaluations": 12
+}

@@ -1,0 +1,68 @@
+<svg width="1000" height="404" viewBox="0 0 1000 404" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Validation accuracy by starting point and final quantization</title>
+<desc id="desc">Four models, each evaluated with no final quantization and per-tensor or per-channel INT4. The top INT4 score is 42 percent.</desc>
+<rect x="0" y="0" width="1000" height="404" fill="#F3F7F9" rx="14"/>
+<text x="27" y="38" fill="#13314B" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">Validation accuracy</text>
+<text x="971" y="36" fill="#405C73" font-family="Arial, sans-serif" font-size="17" font-weight="500" text-anchor="end">MobileNetV2   /   CIFAR-100   /   5,000 images</text>
+<text x="28" y="85" fill="#435A70" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="start">Initial weights</text>
+<text x="405" y="85" fill="#435A70" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">No final quantization</text>
+<text x="634" y="85" fill="#435A70" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Per-tensor INT4</text>
+<text x="863" y="85" fill="#435A70" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Per-channel INT4</text>
+<text x="28" y="122" fill="#13314B" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Dense</text>
+<text x="28" y="144" fill="#486176" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start">Baseline</text>
+<rect x="295" y="98" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="405" y="127" fill="#355896" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">80.80%</text>
+<rect x="311" y="140" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="311" y="140" width="151.9" height="7" fill="#355896" rx="2"/>
+<rect x="524" y="98" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="634" y="127" fill="#AC4C25" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">2.40%</text>
+<rect x="540" y="140" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="540" y="140" width="4.51" height="7" fill="#AC4C25" rx="2"/>
+<rect x="753" y="98" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="863" y="127" fill="#00796A" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">32.44%</text>
+<rect x="769" y="140" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="769" y="140" width="60.99" height="7" fill="#00796A" rx="2"/>
+<text x="28" y="189" fill="#13314B" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">FP32 start</text>
+<text x="28" y="211" fill="#486176" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start">Prune and fine-tune</text>
+<rect x="295" y="165" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="405" y="194" fill="#355896" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">79.52%</text>
+<rect x="311" y="207" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="311" y="207" width="149.5" height="7" fill="#355896" rx="2"/>
+<rect x="524" y="165" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="634" y="194" fill="#AC4C25" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">1.52%</text>
+<rect x="540" y="207" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="540" y="207" width="2.86" height="7" fill="#AC4C25" rx="2"/>
+<rect x="753" y="165" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="863" y="194" fill="#00796A" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">36.04%</text>
+<rect x="769" y="207" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="769" y="207" width="67.76" height="7" fill="#00796A" rx="2"/>
+<text x="28" y="256" fill="#13314B" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Per-tensor INT4 start</text>
+<text x="28" y="278" fill="#486176" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start">Prune and fine-tune</text>
+<rect x="295" y="232" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="405" y="261" fill="#355896" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">78.76%</text>
+<rect x="311" y="274" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="311" y="274" width="148.07" height="7" fill="#355896" rx="2"/>
+<rect x="524" y="232" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="634" y="261" fill="#AC4C25" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">5.70%</text>
+<rect x="540" y="274" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="540" y="274" width="10.72" height="7" fill="#AC4C25" rx="2"/>
+<rect x="753" y="232" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="863" y="261" fill="#00796A" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">42.00%</text>
+<rect x="769" y="274" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="769" y="274" width="78.96" height="7" fill="#00796A" rx="2"/>
+<text x="28" y="323" fill="#13314B" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Per-channel INT4 start</text>
+<text x="28" y="345" fill="#486176" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start">Prune and fine-tune</text>
+<rect x="295" y="299" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="405" y="328" fill="#355896" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">78.90%</text>
+<rect x="311" y="341" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="311" y="341" width="148.33" height="7" fill="#355896" rx="2"/>
+<rect x="524" y="299" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="634" y="328" fill="#AC4C25" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">2.14%</text>
+<rect x="540" y="341" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="540" y="341" width="4.02" height="7" fill="#AC4C25" rx="2"/>
+<rect x="753" y="299" width="220" height="60" fill="#FFFFFF" rx="6"/>
+<text x="863" y="328" fill="#00796A" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle">38.56%</text>
+<rect x="769" y="341" width="188" height="7" fill="#E5EDF0" rx="3"/>
+<rect x="769" y="341" width="72.49" height="7" fill="#00796A" rx="2"/>
+<text x="28" y="390" fill="#435A70" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start">Weight-only simulation    /    70% global L1 pruning on the three fine-tuned paths    /    Bars span 0 to 100%</text>
+</svg>
