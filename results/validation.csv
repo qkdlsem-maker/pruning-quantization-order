@@ -1,0 +1,13 @@
+trajectory,final_grid,correct,total,accuracy_pct,zero_pct
+dense,none,4040,5000,80.8,0.0
+dense,per_tensor,120,5000,2.4,33.4042782686732
+dense,per_channel,1622,5000,32.44,20.39369908877537
+fp32,none,3976,5000,79.52,70.0
+fp32,per_tensor,76,5000,1.52,70.33558263150628
+fp32,per_channel,1802,5000,36.04,70.27220247135165
+per_tensor,none,3938,5000,78.76,70.0
+per_tensor,per_tensor,285,5000,5.7,70.13702885544664
+per_tensor,per_channel,2100,5000,42.0,70.10044180588154
+per_channel,none,3945,5000,78.9,70.0
+per_channel,per_tensor,107,5000,2.14,70.3717813751208
+per_channel,per_channel,1928,5000,38.56,70.29938388789176
