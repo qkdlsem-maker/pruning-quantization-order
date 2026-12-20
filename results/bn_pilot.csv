@@ -1,0 +1,13 @@
+baseline_seed,fine_seed,trajectory,final_grid,total,frozen_correct,recalibrated_correct,frozen_pct,recalibrated_pct,gain_pp,wrong_to_right,right_to_wrong
+2027,2028,dense,none,5000,4040,3919,80.8,78.38,-2.42,114,235
+2027,2028,dense,per_tensor,5000,120,3111,2.4,62.22,59.82,3023,32
+2027,2028,dense,per_channel,5000,1622,3565,32.44,71.3,38.86,2117,174
+2027,2028,fp32,none,5000,3976,3840,79.52,76.8,-2.72,120,256
+2027,2028,fp32,per_tensor,5000,76,3068,1.52,61.36,59.84,3017,25
+2027,2028,fp32,per_channel,5000,1802,3472,36.04,69.44,33.4,1900,230
+2027,2028,per_tensor,none,5000,3938,3798,78.76,75.96,-2.8,126,266
+2027,2028,per_tensor,per_tensor,5000,285,3102,5.7,62.04,56.34,2884,67
+2027,2028,per_tensor,per_channel,5000,2100,3640,42.0,72.8,30.8,1744,204
+2027,2028,per_channel,none,5000,3945,3807,78.9,76.14,-2.76,150,288
+2027,2028,per_channel,per_tensor,5000,107,3102,2.14,62.04,59.9,3023,28
+2027,2028,per_channel,per_channel,5000,1928,3426,38.56,68.52,29.96,1752,254

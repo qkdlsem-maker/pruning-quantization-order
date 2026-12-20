@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 310" role="img" aria-labelledby="title desc">
+<title id="title">Per-tensor start minus FP32 start, in percentage points</title>
+<desc id="desc">Final per-channel INT4 with recalibrated BatchNorm. The three new seed pairs gained 0.24, 0.52 and 1.62 points. The pilot gained 3.36 points.</desc>
+<rect width="880" height="310" fill="#f6f9fb" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#15354a">
+<text x="28" y="35" font-weight="bold" font-size="21">Validation gap after BatchNorm recalibration</text>
+<text x="28" y="60" font-size="16" fill="#415f72">Per-tensor start minus FP32 start  ·  final per-channel INT4  ·  percentage points</text>
+<path d="M28 202H852" stroke="#b8cbd5" stroke-dasharray="4 5"/>
+
+<path d="M260 80V259" stroke="#c3d5dd"/><text x="260" y="284" text-anchor="middle" font-size="15" fill="#415f72">0</text>
+<path d="M402 80V259" stroke="#c3d5dd"/><text x="402" y="284" text-anchor="middle" font-size="15" fill="#415f72">1</text>
+<path d="M544 80V259" stroke="#c3d5dd"/><text x="544" y="284" text-anchor="middle" font-size="15" fill="#415f72">2</text>
+<path d="M686 80V259" stroke="#c3d5dd"/><text x="686" y="284" text-anchor="middle" font-size="15" fill="#415f72">3</text>
+<path d="M828 80V259" stroke="#c3d5dd"/><text x="828" y="284" text-anchor="middle" font-size="15" fill="#415f72">4</text>
+<g font-size="16"><text x="28" y="101" font-weight="bold" fill="#007669">Repeat 1</text><text x="135" y="101">3027 / 3028</text><path d="M260 96H294.08" stroke="#007669" stroke-width="4"/><circle cx="294.08" cy="96" r="7" fill="#007669"/><text x="308.08" y="102" font-weight="bold" fill="#007669">+0.24</text></g>
+<g font-size="16"><text x="28" y="141" font-weight="bold" fill="#007669">Repeat 2</text><text x="135" y="141">4027 / 4028</text><path d="M260 136H333.84000000000003" stroke="#007669" stroke-width="4"/><circle cx="333.84000000000003" cy="136" r="7" fill="#007669"/><text x="347.84000000000003" y="142" font-weight="bold" fill="#007669">+0.52</text></g>
+<g font-size="16"><text x="28" y="181" font-weight="bold" fill="#007669">Repeat 3</text><text x="135" y="181">5027 / 5028</text><path d="M260 176H490.04" stroke="#007669" stroke-width="4"/><circle cx="490.04" cy="176" r="7" fill="#007669"/><text x="504.04" y="182" font-weight="bold" fill="#007669">+1.62</text></g>
+<g font-size="16"><text x="28" y="241" font-weight="bold" fill="#687d90">Pilot</text><text x="135" y="241">2027 / 2028</text><path d="M260 236H737.12" stroke="#687d90" stroke-width="4"/><circle cx="737.12" cy="236" r="7" fill="#687d90"/><text x="751.12" y="242" font-weight="bold" fill="#687d90">+3.36</text></g>
+</g></svg>

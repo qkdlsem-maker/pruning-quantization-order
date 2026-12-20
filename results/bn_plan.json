@@ -1,0 +1,74 @@
+{
+  "baseline_epochs": 20,
+  "baseline_lr": 0.001,
+  "baseline_schedule": "CosineAnnealingLR to 0",
+  "batch_size": 128,
+  "bits": 4,
+  "calibration_per_class": 32,
+  "calibration_seed": 20261221,
+  "calibration_sha256": "8882702a236438e924ad04470332801dd30a98efb28621f2ea701f8752f2ca75",
+  "calibration_size": 3200,
+  "checkpoint": "mobilenet_v2-b0353104.pth",
+  "checkpoint_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "contrasts": {
+    "primary_T_minus_FP32_final_C_recalibrated": "T start minus FP32 start, final C, recalibrated BN",
+    "secondary_T_minus_C_final_C_recalibrated": "T start minus C start, final C, recalibrated BN",
+    "secondary_T_minus_dense_final_C_recalibrated": "T start minus dense, final C, recalibrated BN",
+    "secondary_change_T_minus_FP32_final_C": "Primary contrast minus its frozen BN counterpart"
+  },
+  "cuda": "12.4",
+  "cudnn": 90100,
+  "dataset": "CIFAR100 train only",
+  "dataset_sha256": {
+    "meta": "a5d4786345c961390f865e93b434dbd5c6904ce880667e0cb888c97d449f28b9",
+    "train": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b"
+  },
+  "design": "Matched INT4 order experiment with paired BN arms on three new baseline/fine seed pairs",
+  "deterministic": true,
+  "device": "cuda",
+  "epochs": 10,
+  "fine_schedule": "constant",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "lr": 0.0001,
+  "mask": "global L1 per starting state, fixed in fine-tuning",
+  "model": "mobilenetv2",
+  "normalization": "Frozen vs simultaneous BatchNorm2d running-stat reset and cumulative mean. Dropout off.",
+  "numerical": "FP32 forward with weight-only QDQ at designated stages. No activation quantization.",
+  "numpy": "2.2.6",
+  "optimizer": "Adam",
+  "pairs": [
+    [
+      3027,
+      3028
+    ],
+    [
+      4027,
+      4028
+    ],
+    [
+      5027,
+      5028
+    ]
+  ],
+  "pillow": "12.3.0",
+  "pilot_excluded": true,
+  "pruning_ratio": 0.7,
+  "python": "3.10.21",
+  "reference_run": "451c238fed3b53a0",
+  "reporting": "All seeds, mean and sample SD in pp. No pilot pooling, epoch selection or official test.",
+  "script_sha256": "d7fe34682b433eee6373bc9f892c3003c59ec11ad50bdb1c0df7c546fd0c1c18",
+  "sources": {
+    "pq_bn_repeat.py": "b0793e0753600e50416da467c9b15988dc15750cf4990ff515e9a7ce837c995f",
+    "pq_cross_bn.py": "de45c094dc07278e5474e96287e0a493cb2e349e87c5586a2043d7f109b34c4e",
+    "pq_int4_cross.py": "d7fe34682b433eee6373bc9f892c3003c59ec11ad50bdb1c0df7c546fd0c1c18"
+  },
+  "split_seed": 20261220,
+  "split_sha256": "d20fe4832170ac903596ec4eb4be731d65399bf1168b56abecd64b5cbfa1e6ac",
+  "tf32": false,
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "train_transform": "Compose(\n    RandomCrop(size=(32, 32), padding=4)\n    RandomHorizontalFlip(p=0.5)\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.4914, 0.4822, 0.4465), std=(0.2023, 0.1994, 0.201))\n)",
+  "validation_transform": "Compose(\n    Resize(size=224, interpolation=bilinear, max_size=None, antialias=True)\n    ToTensor()\n    Normalize(mean=(0.4914, 0.4822, 0.4465), std=(0.2023, 0.1994, 0.201))\n)",
+  "weight_decay": 0.0001,
+  "workers": 4
+}
